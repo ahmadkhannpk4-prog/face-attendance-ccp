@@ -1,0 +1,42 @@
+{
+  "source": "LFW-open-set-corrected",
+  "naive": {
+    "t_accept": 0.22,
+    "t_reject": 0.2,
+    "ne": 230,
+    "nu": 160,
+    "id_acc": 1.0,
+    "wrong_id": 0,
+    "review_e": 0,
+    "reject_e": 0,
+    "false_accept_u": 50,
+    "review_u": 28,
+    "reject_u": 82,
+    "far_1n": 0.3125,
+    "frr_1n": 0.0,
+    "review_rate_unknown": 0.175
+  },
+  "corrected": {
+    "t_accept": 0.3495489055693526,
+    "t_reject": 0.30491643518406375,
+    "ne": 230,
+    "nu": 160,
+    "id_acc": 0.9913,
+    "wrong_id": 0,
+    "review_e": 2,
+    "reject_e": 0,
+    "false_accept_u": 1,
+    "review_u": 4,
+    "reject_u": 155,
+    "far_1n": 0.0063,
+    "frr_1n": 0.0,
+    "review_rate_unknown": 0.025
+  },
+  "loo_max_sim_stats": {
+    "n": 310,
+    "mean": 0.2115,
+    "p95": 0.3049,
+    "p99": 0.3495,
+    "max": 0.3836
+  }
+}

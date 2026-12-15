@@ -1,0 +1,12 @@
+streamlit
+numpy
+opencv-python-headless
+onnxruntime
+insightface
+scikit-learn
+pandas
+matplotlib
+seaborn
+tqdm
+scikit-image
+cryptography

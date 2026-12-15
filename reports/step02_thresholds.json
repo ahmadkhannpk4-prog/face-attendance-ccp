@@ -1,0 +1,18 @@
+{
+  "source": "LFW",
+  "n_genuine_pairs": 2790,
+  "n_impostor_pairs": 50000,
+  "n_identities": 62,
+  "max_images_per_id": 10,
+  "eer": 0.0059,
+  "t_eer": 0.22,
+  "far_target": 0.01,
+  "t_at_far_target": 0.206,
+  "frr_at_far_target": 0.0036,
+  "t_accept": 0.22,
+  "t_reject": 0.2,
+  "genuine_mean": 0.5669,
+  "genuine_5th_pct": 0.375,
+  "impostor_mean": 0.0309,
+  "impostor_95th_pct": 0.1487
+}
