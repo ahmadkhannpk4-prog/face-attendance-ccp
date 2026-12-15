@@ -92,7 +92,7 @@ _LIVENESS = None
 def app():
     global _APP
     if _APP is None:
-        _APP = FaceAnalysis(name="buffalo_s", root="models/", providers=["CPUExecutionProvider"])
+        _APP = FaceAnalysis(name="buffalo_s", root=".", providers=["CPUExecutionProvider"])
         _APP.prepare(ctx_id=-1, det_size=(640, 640))
     return _APP
 
